@@ -1,0 +1,10 @@
+# Local Oracle credentials and IDE files
+.env
+*.log
+*.bak
+*.tmp
+*.csv
+*.xlsx
+.DS_Store
+.vscode/
+.idea/
